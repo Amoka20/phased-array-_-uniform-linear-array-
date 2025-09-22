@@ -51,8 +51,52 @@ the only difference in coding is the addition of one pps (progressive phase shif
 so we just need to add a progressive phase shift to the previous code :<br>
 
 ```
+pps = input('desired progressive phase shift: ');    
+u=pi*cos(teta)+pps;                                              
+for n= 0:N-1    
+AF=AF + exp(1j*u*n);                      
+end
+```
+check codes here :<br>
+[exponential form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_exp.m)    <br>
+[sinusoidal form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_sine.m)
 
+## beam steering to desired location 
+if we want to beamsteer to a location it means that we want to focus our power to that point. to achive this goal we will use this calculations :<br>
+<br><br><br><br>
+which are demonstrated in this line of the code :<br>
+
+```m
+phi = input('desired angle for maxima : ');  %desired direction for maxima
+pps = -pi*cosd(phi);                         %calculation of progressive phase shift
 ```
 
+as an example i have beemsteered to three angles (60,75,120):
+<p align="center">
+  <img src="images/60.png" alt="90 Degree Beam" width="400">
+</p>
+<p align="center">
+  <img src="images/75.png" alt="90 Degree Beam" width="400">
+</p>
+<p align="center">
+  <img src="images/120.png" alt="90 Degree Beam" width="400">
+</p>
 
+you can check the code [here](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_maxima_desired_direction.m) <br>
+
+## null steering
+below image shows the concept behind the code :
+<br><br><br><br>
+which is demonstrated in this lines of the code :
+
+```
+nullphi = input('desired angle for nulling : ');   
+pps = 2*pi/N-pi*cosd(nullphi);                      
+```
+an examples is provided :(null steering to 40 degree)
+<p align="center">
+  <img src="images/40.png" alt="90 Degree Beam" width="400">
+</p>
+
+you can check the code [here](ULA_null_desired_direction.m) <br>
 
