@@ -123,4 +123,4 @@ for a=1:16
  end    
 end
 ```
-check the code [here](images/16_phase_code.m) and you can check the excel file in images folder.
+check the code [here](16_phase_code.m) and you can check the excel file in images folder.
