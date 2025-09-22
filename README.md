@@ -1,12 +1,23 @@
 # phased array: uniform linear array
 This repository contains MATLAB codes that demonstrate different applications of a Uniform Linear Array (ULA), including beam steering to a desired direction and null steering.
-
-First, let’s understand what a ULA is. Suppose you have a single isotropic antenna (an antenna whose power is distributed equally in all directions). If you arrange multiple such antennas in a line and feed them with sinusoids that have no phase shift relative to each other, the power distribution in different directions changes. In other words, the array now focuses the power in a particular direction (which is 90 degree in this example without any progressive phase shift) <br>
+i will divide the discussion into two parts :<br>
+1. we have access to all phases (we can apply continuous phase shift to our phase shifters that are located before the antenna) in this part we will see four codes :<br>
+1.1 the simplest case with no progressive phase shift<br>
+1.2 applying a progreesive phase shift to change beam steering direction<br>
+1.3 this code accepts an angle (degree) and beemsteers to that angle (points a maxima to that direction)<br>
+1.4 this code accepts an angle (degree) and null steers to that angle (points a null to that direction)<br> <br>
+2. in second part we assume controlling phase shifters digital with 4 bits so we have access to 16 phases for each antenna and also the phase shifter in reality can not be exactly the same so we will also consider this issue (two phase shifters will not produce the same phase shift by applying the same voltage )<br> <br>
+First, let’s understand the concept behind ULA. Suppose that you have multiple isotropic antenna (an antenna whose power is distributed equally in all directions). If you arrange this antennas in a line and feed them with sinusoids that have no phase shift relative to each other, the power distribution in different directions changes. In other words, the array now focuses the power in a particular direction (which is 90 degree in this example without any progressive phase shift) <br>
 like what you see in below image, when we use this antennas together, the power won't be equally distributed anymore :
 <p align="center">
-  <img src="images/no_progressive_phae_shift.png" alt="90 Degree Beam" width="400">
+  <img src="images/90_degree.png" alt="90 Degree Beam" width="400">
 </p>
-In this project, our approach is to start with a simple code and gradually increase the complexity to demonstrate more advanced scenarios while investigating the physics behind the codes.
+<br>
+In this project, our approach is to start with a simple code and gradually increase the complexity to demonstrate more advanced scenarios while investigating the physics behind the codes.<br>
+our assumptions for this codes include :<br>
+1. no coupling between antennas
+2. isotropic antennas
+3. d = $\frac{\lambda}{2}$ (distance between two adjacent antennas)
 
 
 
