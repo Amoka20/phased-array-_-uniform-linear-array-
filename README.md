@@ -19,25 +19,40 @@ our assumptions for this codes include :<br>
 2. isotropic antennas<br>
 3. d = λ / 2 (distance between two adjacent antennas and is the wave λ length)<br>
 4. far field assumption (we are distant away from the ULA) <br> <br>
+
 ## no progressive phase shift
+
 now take a look at this image to better visulize the concept : 
 <p align="center">
   <img src="images/concept.jpg" alt="90 Degree Beam" width="400">
 </p>
 so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
 <br> <br> <br> <br>
-you can check both formats (exponential and sinusoidal) in code sections. <br>
-ULA_no_progressive_phase_shift.m   -> exponential form <br>
-<a href="">Open Exponential Form (HTML)</a>
+you can check both formats (exponential and sinusoidal) in this codes : <br>
+<a href="https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift.m">exponential form</a> <br>
+<a href="https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift_sine.m">sinusoidal form</a> <br>
+in the first code the addition of exponentials is used to make the array factor :
 
-ULA_no_progressive_phase_shift.m   -> sinusoidal form <br>
-the maximum will be at : <br>
+```m
+u=pi*cos(teta);                                             
+for n= 0:N-1    
+AF=AF + exp(1j*u*n);                      
+end
+```
+and in second code AF  is made by the fraction of two sinusoids :
+```m
+u=(2*pi*d/lambda)*cos(teta); 
+AF = sin(N/2*u)./sin(u/2);    
+```
+
+## with progressive phase shift
+the only difference in coding is the addition of one pps (progressive phase shift to formulas ) the calculations are as below :
 <br> <br> <br> <br>
+so we just need to add a progressive phase shift to the previous code :<br>
 
-## add progressive phase shift 
-you can see the calculations below :
+```
 
-
+```
 
 
 
