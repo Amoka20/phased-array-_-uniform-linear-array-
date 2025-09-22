@@ -20,7 +20,7 @@ our assumptions for this codes include :<br>
 3. d = λ / 2 (distance between two adjacent antennas and is the wave λ length)<br>
 4. far field assumption (we are distant away from the ULA) <br> <br>
 
-## no progressive phase shift
+## 1.1 no progressive phase shift
 
 now take a look at this image to better visulize the concept : 
 <p align="center">
@@ -45,7 +45,7 @@ u=(2*pi*d/lambda)*cos(teta);
 AF = sin(N/2*u)./sin(u/2);    
 ```
 
-## with progressive phase shift
+## 1.2 with progressive phase shift
 the only difference in coding is the addition of one pps (progressive phase shift to formulas ) the calculations are as below :
 <br> <br> <br> <br>
 so we just need to add a progressive phase shift to the previous code :<br>
@@ -61,7 +61,7 @@ check codes here :<br>
 [exponential form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_exp.m)    <br>
 [sinusoidal form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_sine.m)
 
-## beam steering to desired location 
+## 1.3 beam steering to desired location 
 if we want to beamsteer to a location it means that we want to focus our power to that point. to achive this goal we will use this calculations :<br>
 <br><br><br><br>
 which are demonstrated in this line of the code :<br>
@@ -84,7 +84,7 @@ as an example i have beemsteered to three angles (60,75,120):
 
 you can check the code [here](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_maxima_desired_direction.m) <br>
 
-## null steering
+## 1.4 null steering
 below image shows the concept behind the code :
 <br><br><br><br>
 which is demonstrated in this lines of the code :
@@ -99,4 +99,8 @@ an examples is provided :(null steering to 40 degree)
 </p>
 
 you can check the code [here](ULA_null_desired_direction.m) <br>
+
+## access to 16 phases 
+now we assume that we dont have access to all phases for a phase shifter. we are controlling the phases using 4 control bits that leads to 16 phases . so we can expect some error.
+what i will do is that i will perform an exhaustive search which means that i will check all possible cases and make a look up table of all directions . in this part i assume that N = 4 AND there are four antennas.<br>
 
