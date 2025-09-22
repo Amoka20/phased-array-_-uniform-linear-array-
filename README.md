@@ -19,19 +19,25 @@ our assumptions for this codes include :<br>
 2. isotropic antennas<br>
 3. d = λ / 2 (distance between two adjacent antennas and is the wave λ length)<br>
 4. far field assumption (we are distant away from the ULA) <br> <br>
+## no progressive phase shift
 now take a look at this image to better visulize the concept : 
 <p align="center">
   <img src="images/concept.jpg" alt="90 Degree Beam" width="400">
 </p>
 so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
 <br> <br> <br> <br>
-you can check both formats (exponential and sinusoidal) in code sections. 
-![exponential_form](https://www.google.com)
-[sinusoidal form](../ULA_no_progressive_phase_shift_sine.m)
-also the maximum will be at : <br>
+you can check both formats (exponential and sinusoidal) in code sections. <br>
+ULA_no_progressive_phase_shift.m   -> exponential form <br>
+<a href="">Open Exponential Form (HTML)</a>
+
+ULA_no_progressive_phase_shift.m   -> sinusoidal form <br>
+the maximum will be at : <br>
 <br> <br> <br> <br>
 
-and we can see nulls 
+## add progressive phase shift 
+you can see the calculations below :
+
+
 
 
 
