@@ -15,10 +15,15 @@ like what you see in below image, when we use this antennas together, the power 
 <br>
 In this project, our approach is to start with a simple code and gradually increase the complexity to demonstrate more advanced scenarios while investigating the physics behind the codes.<br>
 our assumptions for this codes include :<br>
-1. no coupling between antennas
-2. isotropic antennas
-3. d = $\frac{\lambda}{2}$ (distance between two adjacent antennas)
-
+1. no coupling between antennas<br>
+2. isotropic antennas<br>
+3. d = λ / 2 (distance between two adjacent antennas and is the wave λ length)<br>
+4. far field assumption (we are distant away from the ULA) <br> <br>
+now take a look at this image to better visulize the concept : 
+<p align="center">
+  <img src="images/90_degree.png" alt="90 Degree Beam" width="400">
+</p>
+<br>
 
 
 
