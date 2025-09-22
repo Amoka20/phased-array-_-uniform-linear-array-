@@ -29,8 +29,8 @@ now take a look at this image to better visulize the concept :
 so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
 <br> <br> <br> <br>
 you can check both formats (exponential and sinusoidal) in this codes : <br>
-<a href="https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift.m">exponential form</a> <br>
-<a href="https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift_sine.m">sinusoidal form</a> <br>
+<a href="https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift.m">exponential form</a> <br>
+<a href="https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift_sine.m">sinusoidal form</a> <br>
 in the first code the addition of exponentials is used to make the array factor :
 
 ```m
@@ -58,8 +58,8 @@ AF=AF + exp(1j*u*n);
 end
 ```
 check codes here :<br>
-[exponential form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_exp.m)    <br>
-[sinusoidal form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_sine.m)
+[exponential form](https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_exp.m)    <br>
+[sinusoidal form](https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_with_progressive_phase_shift_sine.m)
 
 ## 1.3 beam steering to desired location 
 if we want to beamsteer to a location it means that we want to focus our power to that point. to achive this goal we will use this calculations :<br>
@@ -82,7 +82,7 @@ as an example i have beemsteered to three angles (60,75,120):
   <img src="images/120.png" alt="90 Degree Beam" width="400">
 </p>
 
-you can check the code [here](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_maxima_desired_direction.m) <br>
+you can check the code [here](https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_maxima_desired_direction.m) <br>
 
 ## 1.4 null steering
 below image shows the concept behind the code :
@@ -103,4 +103,24 @@ you can check the code [here](ULA_null_desired_direction.m) <br>
 ## access to 16 phases 
 now we assume that we dont have access to all phases for a phase shifter. we are controlling the phases using 4 control bits that leads to 16 phases . so we can expect some error.
 what i will do is that i will perform an exhaustive search which means that i will check all possible cases and make a look up table of all directions . in this part i assume that N = 4 AND there are four antennas.<br>
-
+an exhaustive search is done from 0 t0 180 with 0.1 degree steps and the final result for each phase is provided in an excel file .
+```
+for a=1:16
+ for b=1:16
+  for c=1:16
+   for d=1:16
+     y=abs(amp1(a)*exp(1j*Pshifter1(a))+amp2(b)*exp(1j*(x) ...
+         +1j*Pshifter2(b))+amp3(c)*exp(2j*(x)+1j*Pshifter3(c))+amp4(d)*exp(3j*(x)+1j*Pshifter4(d)));
+     if(y<res)
+      res=y;
+      a1=a;
+      b1=b;
+      c1=c;
+      d1=d;
+     end
+   end
+  end
+ end    
+end
+```
+check the code [here](images/16_phase_code.m) and you can check the excel file in images folder.
