@@ -1,3 +1,7 @@
 # phased array: uniform linear array
-This repository contains matlab codes that domonstrate defferent applications of ULA (uniform linear array ) including beam steering to a desired direction and null steering .
-[View MATLAB Live Script](docs/tutorial.html)
+This repository contains MATLAB codes that demonstrate different applications of a Uniform Linear Array (ULA), including beam steering to a desired direction and null steering.
+
+First, let’s understand what a ULA is. Suppose you have a single isotropic antenna (an antenna whose power is distributed equally in all directions). If you arrange multiple such antennas in a line and feed them with sinusoids that have no phase shift relative to each other, the power distribution in different directions changes. In other words, the array now focuses the power in a particular direction (which is 90 degree in this example without any progressive phase shift)
+
+In this project, our approach is to start with a simple code and gradually increase the complexity to demonstrate more advanced scenarios.
+
