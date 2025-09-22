@@ -102,7 +102,7 @@ you can check the code [here](ULA_null_desired_direction.m) <br>
 
 ## access to 16 phases 
 now we assume that we dont have access to all phases for a phase shifter. we are controlling the phases using 4 control bits that leads to 16 phases . so we can expect some error.
-what i will do is that i will perform an exhaustive search which means that i will check all possible cases and make a look up table of all directions . in this part i assume that N = 4 AND there are four antennas.<br>
+what i will do is that i will perform an exhaustive search which means that i will check all possible cases and make a look up table of all directions . in this part i assume that N = 4 and there are four antennas.<br>
 an exhaustive search is done from 0 t0 180 with 0.1 degree steps and the final result for each phase is provided in an excel file .
 ```
 for a=1:16
