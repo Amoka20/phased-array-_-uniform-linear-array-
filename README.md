@@ -26,8 +26,10 @@ now take a look at this image to better visulize the concept :
 <p align="center">
   <img src="images/concept.jpg" alt="90 Degree Beam" width="400">
 </p>
-so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
-<br> <br> <br> <br>
+so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br> <br>
+<p align="center">
+  <img src="images/AF_no_phase_shift.jpg" alt="90 Degree Beam" width="400">
+</p>
 you can check both formats (exponential and sinusoidal) in this codes : <br>
 <a href="https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift.m">exponential form</a> <br>
 <a href="https://github.com/Amoka20/phased-array-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift_sine.m">sinusoidal form</a> <br>
@@ -47,7 +49,9 @@ AF = sin(N/2*u)./sin(u/2);
 
 ## 1.2 with progressive phase shift
 the only difference in coding is the addition of one pps (progressive phase shift to formulas ) the calculations are as below :
-<br> <br> <br> <br>
+<p align="center">
+  <img src="images/AF_phase_shift.jpg" alt="90 Degree Beam" width="400">
+</p>
 so we just need to add a progressive phase shift to the previous code :<br>
 
 ```
@@ -63,7 +67,9 @@ check codes here :<br>
 
 ## 1.3 beam steering to desired location 
 if we want to beamsteer to a location it means that we want to focus our power to that point. to achive this goal we will use this calculations :<br>
-<br><br><br><br>
+<p align="center">
+  <img src="images/maximum.jpg" alt="90 Degree Beam" width="400">
+</p>
 which are demonstrated in this line of the code :<br>
 
 ```m
@@ -86,7 +92,9 @@ you can check the code [here](https://github.com/Amoka20/phased-array-uniform-li
 
 ## 1.4 null steering
 below image shows the concept behind the code :
-<br><br><br><br>
+<p align="center">
+  <img src="images/null.jpg" alt="90 Degree Beam" width="400">
+</p>
 which is demonstrated in this lines of the code :
 
 ```
