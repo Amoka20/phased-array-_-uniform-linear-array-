@@ -21,9 +21,17 @@ our assumptions for this codes include :<br>
 4. far field assumption (we are distant away from the ULA) <br> <br>
 now take a look at this image to better visulize the concept : 
 <p align="center">
-  <img src="images/90_degree.png" alt="90 Degree Beam" width="400">
+  <img src="images/concept.jpg" alt="90 Degree Beam" width="400">
 </p>
-<br>
+so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
+<br> <br> <br> <br>
+you can check both formats (exponential and sinusoidal) in code sections. 
+[]()
+[]()
+also the maximum will be at : <br>
+<br> <br> <br> <br>
+
+and we can see nulls 
 
 
 
