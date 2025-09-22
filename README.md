@@ -26,7 +26,7 @@ now take a look at this image to better visulize the concept :
 so there is a π cos(θ) difference between two adjacent antennas . now take the first antenna as reference so there is π cos(θ) difference between the the second antenna and reference , 2π cos(θ) with third and reference and so on. we will add up this differences and find the total addition formula in a desired direction . so we can write the array factor formula as :<br>
 <br> <br> <br> <br>
 you can check both formats (exponential and sinusoidal) in code sections. 
-[exponential_form](https://github.com/Amoka20/phased-array-_-uniform-linear-array-/blob/main/ULA_no_progressive_phase_shift.m)
+![exponential_form](https://www.google.com)
 [sinusoidal form](../ULA_no_progressive_phase_shift_sine.m)
 also the maximum will be at : <br>
 <br> <br> <br> <br>
